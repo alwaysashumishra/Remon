@@ -1,0 +1,268 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    display: flex   ;
+}
+.left{
+    height: 100%;
+    width: 27%;
+    background: #f3f3f3;
+}
+.left-bottom{
+    height: 10%;
+     width: 27%;
+    position:absolute;
+    top: 90%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 30px;
+    padding-right:25px ;
+   
+}
+.left-bottom i{
+   font-size: 25px;
+}
+.square{
+    width: 20px;
+    height: 20px;
+    background: #f3f3f3;
+    border: 4px solid black;
+    rotate: 45deg;
+    margin: 30px 50px ;
+
+
+}
+.center{
+    height: 100%;
+    width: 46%;
+    background-image: url(https://i.pinimg.com/736x/e9/56/10/e95610bcb8a93915f52a21caf7a8830c.jpg);
+    background-size: cover;
+}
+.right{
+    height: 100%;
+    width: 27%;
+    background: black;
+    padding:15px ;
+}
+.right-top{
+    justify-self: center;
+    height: 5%;
+    width: 80%;
+    background: rgb(20, 20, 20);
+    padding: 6px 30px;
+    align-items: center;
+    border-radius: 15px;
+}
+.right-top i{
+    color: white;
+    
+}
+.right-center{
+    background:  black ;
+    height: 80%;
+    width: 100%;
+    margin-top:40px ;
+    padding-top:100px ;
+    color: white;
+}
+.right-center h3{
+    padding:10px ;
+    font-family:  Arial;
+    font-weight: 500;
+    font-size:1.4 ;
+}
+.right-center p{
+    padding:10px ;
+    font-family: sans-serif;
+    font-size: .9vw;
+    font-weight: 400;
+}
+.right-center-third{
+    padding: 5px;
+    height: 50%;
+    width: 100%;
+    background:black;
+}
+.elem{
+    height: 32%;
+    width: 100%;
+    margin-bottom: 4px;
+    padding: 2px;
+    color: #f3f3f3;
+    display: flex;
+    gap: 30px;
+}
+.elem h4{
+    font-size: 16px;
+    padding: 15px;
+    font-weight: 500;
+    
+}
+.im-1{
+    height: 100%;
+    width: 20%;
+    background-image: url(https://i.pinimg.com/736x/8c/d8/c1/8cd8c1e113d8a2598b72bbdab35fe70f.jpg);
+    background-size: cover;
+
+}
+.im-2{
+    height: 100%;
+    width: 20%;
+    background-image: url(https://i.pinimg.com/236x/e2/4d/78/e24d7840acab9d4e188db6ee54ae2d88.jpg);
+    background-size: cover;
+    background-position: top;
+
+}
+.im-3{
+    height: 100%;
+    width: 20%;
+    background-image: url(https://i.pinimg.com/236x/ac/fe/a9/acfea97385fa7e7d48b0f49f391821f0.jpg);
+    background-size: cover;
+
+}
+.left-up{
+    position:absolute;
+    background: #f3f3f3;
+    top:20% ;
+    left: 5%;
+    width: 30%;
+    height: 60%;
+    padding: 90px 5px;
+}
+.left-up h1{
+    font-size: 4.4vw ;
+    font-weight: 400;
+    line-height: 5vw;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.left-up h4{
+    margin-top: 20px;
+    padding-left: 8%;
+    font-family: sans-serif;
+    font-size: .9vw;
+    font-weight: 300;
+}
+big{
+    padding-left: 27px;
+    font-family: sans-serif;
+    font-size: 4.4vw;
+    font-weight: 550;
+}
+.section{
+    height: 100%;
+    width: 100%;
+    background:black;
+    display: grid;
+    grid-template-columns: 40% 30% 30%;
+    grid-template-rows: 50% 50%;
+}
+#cont1{
+    background-image: url(https://i.pinimg.com/736x/32/06/61/320661a5dc35ca16059357d2a241d44e.jpg);
+    background-size:cover ;
+    background-position: center;
+    grid-row:1/3 ;
+    border: 5px solid rgb(138, 137, 134);
+ 
+}
+#cont2{
+    background-image: url(https://i.pinimg.com/736x/91/11/5d/91115d210b49d886c48912ad8213fb1f.jpg);
+    background-size:cover ;
+    
+    border: 5px solid rgb(138, 137, 134);
+}
+#cont3{
+    background-image: url(https://i.pinimg.com/236x/87/41/2c/87412ccc2758155ee20b1eb31749d71c.jpg);
+    background-size:cover ;
+    border: 5px solid rgb(133, 132, 130);
+}
+#cont4{
+    background-image: url(https://i.pinimg.com/236x/39/06/fb/3906fb8644b152baec3f3eb0d74dfeac.jpg);
+    background-size:cover ;
+
+    border: 5px solid rgb(138, 136, 132);
+}
+#cont5{
+    background-image: url(https://i.pinimg.com/474x/22/be/9e/22be9ec7c5a5271dbcc2c7f95663a6cd.jpg);
+    background-size: cover;
+    background-position:center;
+    border: 5 solid rgb(139, 137, 131);
+}
+.rect{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top:142%;
+    right: 26%;
+    background: #0a0a0a;
+    rotate: 45deg;
+    
+}
+.section-1{
+    height: 100%;
+    width: 100%;
+   background-color: #0a0a0a;
+    background-size: cover;
+    color: white;
+}
+.top-1{
+    height: 25%;
+    width: 100%;
+    padding: 30px;
+}
+.top-1 h1{
+    font-size: 4vw;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600 ;
+    text-align: center;
+   
+}
+.sec-1-center{
+    background: rgb(32, 32, 32);
+    height: 60%;
+    width: 100%;
+    padding: 50px 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.sec-1-center i{
+    font-size: 24px;
+
+
+}
+.start{
+    height: 80%;
+    width: 15%;
+    /* background:linear-gradient(to right,gray, black); */
+    background-image: url(https://images.highfile.com/wp-content/uploads/2024/03/Classic-A4-Newspaper-Article-Template-Page-01.png?strip=all&lossy=1&quality=90&webp=90&sharp=1&ssl=1&fit=814,1042);
+    background-size: cover;
+    border-radius: 14px;
+}
+.mid{
+    height: 100%;
+    width: 30%;
+    /* background: linear-gradient(to right,gray, black);
+     */
+     background-image: url(https://images.highfile.com/wp-content/uploads/2024/09/Classic-Breaking-News-Newspaper-Template-Google-Docs-1.jpg?strip=all&lossy=1&quality=90&webp=90&sharp=1&ssl=1);
+    background-size: cover;
+    border-radius: 14px;
+}
+.end{
+    /* background:linear-gradient(to right,gray, black); */
+    background-image: url(https://marketplace.canva.com/EAGQmQGQrfY/2/0/1131w/canva-white-illustrated-environment-magazine-o1kG0E0o9oU.jpg);
+    background-size: cover;
+    height: 80%;
+    width: 15%;
+    border-radius: 14px;
+}
